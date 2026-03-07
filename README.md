@@ -20,14 +20,16 @@ https://github.com/Mohd-Nafish/InteractiveCalendarKitt
 
 ## Usage
 
-import InteractiveCalendarKit
-
-struct ContentView: View {
-    @State private var selectedDate = Date()
-    var body: some View {
-        InteractiveCalendarView(selectedDate: $selectedDate)
+    import InteractiveCalendarKit
+    struct ContentView: View {
+        @State private var selectedDate = Date()
+        var body: some View {
+            InteractiveCalendarView(selectedDate: $selectedDate)
+        }
     }
-}
+
+
+
 
 Screenshoot 
 
