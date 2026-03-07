@@ -24,7 +24,6 @@ import InteractiveCalendarKit
 
 struct ContentView: View {
     @State private var selectedDate = Date()
-
     var body: some View {
         InteractiveCalendarView(selectedDate: $selectedDate)
     }
